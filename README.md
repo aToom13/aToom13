@@ -107,8 +107,8 @@ My hands-on background includes renewable energy, electronics, and the **DENEYAP
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aToom13/aToom13/f56ccfaabbb6ad619e212153c88dd0f83404a255/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aToom13/aToom13/f56ccfaabbb6ad619e212153c88dd0f83404a255/snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/aToom13/aToom13/f56ccfaabbb6ad619e212153c88dd0f83404a255/snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aToom13/aToom13/8a0d5282a67affae2a154dac4ac76c597d311ba8/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aToom13/aToom13/8a0d5282a67affae2a154dac4ac76c597d311ba8/snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/aToom13/aToom13/8a0d5282a67affae2a154dac4ac76c597d311ba8/snake.svg" />
   </picture>
 </div>
