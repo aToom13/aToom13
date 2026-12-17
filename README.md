@@ -31,29 +31,51 @@ My current interests are **AI developer tools**, **computer vision**, and **embe
 
 #### [AtomCLI](https://github.com/aToom13/AtomCLI) · AI Developer Tools
 
-A terminal AI coding assistant with multiple model providers, local tools, and MCP integration. It includes an interactive terminal UI, a headless HTTP server, and an Android companion app.
+A terminal coding assistant with multiple model providers, local tools, and MCP integration. I can use it from the terminal, a headless server, or an Android companion app.
 
-`TypeScript` `Bun` `Dart / Flutter`
+`TypeScript` `Bun` `Dart / Flutter` · [Latest release](https://github.com/aToom13/AtomCLI/releases/latest)
 
-#### [Temel_Otonom](https://github.com/aToom13/Temel_Otonom) · Computer Vision & Driving
+#### [ProjectHub](https://github.com/aToom13/ProjectHub) · Linux Development Environments
 
-A camera-based driving project combining lane tracking, road-center estimation, and YOLOv8 object detection. It connects vision output to PID steering and speed control, with Arduino communication and a live telemetry interface for testing.
+I keep my code in its usual folder and give each project its own tools and services in a rootless Podman container. A terminal dashboard and local MCP server manage the environments.
 
-`Python` `OpenCV` `YOLOv8` `Arduino`
+`Rust` `Podman` `MCP` · [Latest release](https://github.com/aToom13/ProjectHub/releases/latest)
 
 #### [Atom-Shell](https://github.com/aToom13/Atom-Shell) · Linux Desktop
 
-My Hyprland desktop shell, based on Caelestia. It brings together desktop controls, device management, and network diagnostics, with installation, update, backup, and rollback scripts for keeping the setup manageable across machines.
+My daily Hyprland shell, built on Caelestia. It brings the launcher, media controls, device management, and Nexus settings together in one interface.
 
-`QML` `Quickshell` `Shell` `Hyprland`
+`QML` `Quickshell` `Hyprland` `Shell`
 
-#### [kiCAD](https://github.com/aToom13/kiCAD) · Electronics & PCB Design
+#### [PcIntercom](https://github.com/aToom13/PcIntercom) · Android & Linux
 
-Circuit schematics and PCB layouts for robotics and embedded projects. This is the hardware side of my work: designing boards, planning connections, and bringing electronics into the projects I build.
+I use my phone to play announcements and voice messages on a Linux PC. The PC can also record a short reply and transcribe Turkish speech locally.
 
-`KiCad` `Circuit Design` `Embedded Electronics`
+`Flutter` `FastAPI` `Whisper` · [Latest release](https://github.com/aToom13/PcIntercom/releases/latest)
 
-I'm also working on **UGV**, a ROS 2 / Gazebo ground vehicle simulation focused on route following and sensor integration.
+#### [SoundCutter](https://github.com/aToom13/SoundCutter) · Android Audio
+
+Split long recordings into smaller M4A files on the phone. A few seconds of overlap at each cut keep sentences easy to follow across files.
+
+`Kotlin` `Android` `AAC` · [Latest release](https://github.com/aToom13/SoundCutter/releases/latest)
+
+#### [UsbNetShare](https://github.com/aToom13/UsbNetShare) · Android Connectivity
+
+A Quick Settings tile opens USB tethering settings. The app shows the USB and network status and finds the closest available settings screen on each device.
+
+`Kotlin` `Android` · [Latest release](https://github.com/aToom13/UsbNetShare/releases/latest)
+
+#### UGV · Robotics & PCB Design
+
+I use ROS 2 and Gazebo to test route following and sensor integration for a six-wheel ground vehicle. The [SAFE-ROVER electronics in kiCAD](https://github.com/aToom13/kiCAD) cover power distribution, sensor interfaces, and hardware safety circuits.
+
+`ROS 2` `Gazebo` `KiCad`
+
+#### [Temel_Otonom](https://github.com/aToom13/Temel_Otonom) · Computer Vision & Driving
+
+A camera-based driving experiment that combines lane tracking and object detection with PID steering, Arduino control, and live telemetry.
+
+`Python` `OpenCV` `YOLOv8` `Arduino`
 
 ---
 
