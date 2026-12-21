@@ -10,6 +10,7 @@
   </p>
 
   <p>
+    <a href="https://atoom13.github.io/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
     <a href="#about-me">About</a> &nbsp;·&nbsp;
     <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
     <a href="#background--experience">Background</a> &nbsp;·&nbsp;
